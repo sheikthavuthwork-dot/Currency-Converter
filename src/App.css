@@ -82,13 +82,14 @@ body {
 
 .input-value {
   width: 100%;
-  padding: 12px 15px;
+  padding: 12px 5px;
   margin-bottom: 18px;
   border-radius: 10px;
   font-size: 1rem;
   background: rgba(255, 255, 255, 0.9);
   color: #2c3e50;
   transition: all 0.3s ease;
+  
 }
 
 .input-value:focus {
