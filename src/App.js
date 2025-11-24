@@ -22,7 +22,6 @@ function App() {
   };
 
   const handleConvert = () => {
-    
     if (!amount || isNaN(amount)) {
       alert("Please enter a valid number");
       return;
